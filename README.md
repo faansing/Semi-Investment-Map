@@ -1,3 +1,3 @@
 # Semi-Investment-Map
 
-**[Preview](https://faansing.github.io/Semi-Investment-Map/)**
+**[Preview](https://github.com/faansing/Semi-Investment-Map/tree/Preview)**
